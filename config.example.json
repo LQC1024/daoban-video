@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "projectRoot": "../projects",
+  "videoRoot": "../videos",
+  "templateRoot": "../templates",
+  "toolRoot": "../tools",
+  "notion": {
+    "databaseId": null,
+    "dataSourceId": null
+  }
+}

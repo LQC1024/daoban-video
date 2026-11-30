@@ -1,0 +1,6 @@
+interface:
+  display_name: "倒班健康视频"
+  short_description: "开始或继续倒班健康某期视频，恢复进度并按阶段调用写稿、动画和封面资源"
+  default_prompt: "使用 $daoban-video，检查当前进度并帮我开始或继续一期视频。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "character-51188",
+      "path": "assets/character/51188.png",
+      "bytes": 3124861,
+      "sha256": "a4364550b67381df166d9814efc2cda8d6bbd3e1cd6c70a654854068b4bc7087",
+      "format": "PNG",
+      "width": 1536,
+      "height": 1024,
+      "rights": "用户明确指定随账号Skill上传其公开GitHub仓库；未另行授予第三方通用再分发、肖像或商用许可"
+    },
+    {
+      "id": "cover-health-v2",
+      "path": "assets/cover-health/reference.png",
+      "bytes": 1997230,
+      "sha256": "6e8c40dd153f4c0c588b2d646bedebf5e00e66219df9ceb3bfb1db9e434d07c9",
+      "format": "PNG",
+      "width": 1086,
+      "height": 1448,
+      "rights": "用户明确指定随账号Skill上传其公开GitHub仓库；未另行授予第三方通用再分发、肖像或商用许可"
+    },
+    {
+      "id": "cover-health-prompt",
+      "path": "assets/cover-health/prompt.md",
+      "bytes": 5787,
+      "sha256": "5a8dcc5e79d60b840e6fab4a9c5c5fcff6de98699b411fcecb28832e16d36aad",
+      "format": "Markdown",
+      "width": null,
+      "height": null,
+      "rights": "用户明确指定随账号Skill上传其公开GitHub仓库；未另行授予第三方通用再分发、肖像或商用许可"
+    },
+    {
+      "id": "cover-rebirth-v1",
+      "path": "assets/cover-rebirth/reference.jpg",
+      "bytes": 208181,
+      "sha256": "9d6e449d114d5627b613786391edd26b198f70562443d5a2a95d8aaf346a8167",
+      "format": "JPEG",
+      "width": 960,
+      "height": 1280,
+      "status": "user-confirmed-reference",
+      "sourceName": "51612.jpg",
+      "rights": "用户明确指定随账号Skill上传其公开GitHub仓库；未另行授予第三方通用再分发、肖像或商用许可"
+    },
+    {
+      "id": "cover-rebirth-prompt",
+      "path": "assets/cover-rebirth/prompt.md",
+      "bytes": 2919,
+      "sha256": "9b7b2652560f213c9a4fd2ba010e90f78d939772a85adf5fd59506aeb1853346",
+      "format": "Markdown",
+      "status": "reference-derived-instructions",
+      "rights": "根据用户提供模板提取的复用说明；仅用于账号制作"
+    }
+  ]
+}
